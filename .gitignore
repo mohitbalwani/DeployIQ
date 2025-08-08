@@ -1,0 +1,23 @@
+# dist
+/upload-service/dist/
+/deploy-service/dist/
+/request-handler-service/dist/
+
+# node_modules
+/upload-service/node_modules/
+/deploy-service/node_modules/
+/request-handler-service/node_modules/
+
+# env files
+/upload-service/.env
+/deploy-service/.env
+/request-handler-service/.env
+
+# tsbuildinfo
+/upload-service/tsconfig.tsbuildinfo
+/deploy-service/tsconfig.tsbuildinfo
+/request-handler-service/tsconfig.tsbuildinfo
+
+# Additonal files
+dump.rdb
+.DS_Store
